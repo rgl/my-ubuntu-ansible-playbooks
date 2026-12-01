@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euxo pipefail
 
-# e.g. vagrant-windows-sysprep (0.0.10, global)
+# e.g. vagrant-windows-sysprep (0.0.12, global)
 actual_version="$(vagrant plugin list | perl -ne '
 $n = quotemeta($ENV{VAGRANT_PLUGIN_NAME});
 $v = quotemeta($ENV{VAGRANT_PLUGIN_VERSION});

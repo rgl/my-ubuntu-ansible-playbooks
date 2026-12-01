@@ -25,7 +25,7 @@ vagrant_vsphere_plugin_version: '1.15.0'
 # see https://rubygems.org/gems/vagrant-windows-sysprep
 # see https://github.com/rgl/vagrant-windows-sysprep
 # renovate: datasource=rubygems depName=vagrant-windows-sysprep
-vagrant_windows_sysprep_plugin_version: '0.0.10'
+vagrant_windows_sysprep_plugin_version: '0.0.12'
 
 vagrant_provision_username: '{{ ansible_user }}'
 vagrant_provision_password: '{{ ansible_password }}'
