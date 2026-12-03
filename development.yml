@@ -33,6 +33,7 @@
     - terraform
     - terramate
     - vagrant
+    - microsandbox
     - go
     - tinygo
     - rust

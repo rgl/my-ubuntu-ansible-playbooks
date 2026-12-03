@@ -1,0 +1,8 @@
+- name: Install microsandbox
+  args:
+    executable: /bin/bash
+  ansible.builtin.shell: "{{ lookup('file', 'install-microsandbox.sh') }}"
+  environment:
+    MICROSANDBOX_VERSION: "{{ microsandbox_version }}"
+  register: microsandbox_result
+  changed_when: "'ANSIBLE CHANGED NO' not in microsandbox_result.stdout_lines"
