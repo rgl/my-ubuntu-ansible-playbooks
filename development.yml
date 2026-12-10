@@ -51,6 +51,7 @@
     - dagger
     - syft
     - grype
+    - hbom
     - kind
     - solo2
     - fido2

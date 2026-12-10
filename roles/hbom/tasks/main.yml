@@ -1,0 +1,23 @@
+- name: Install hbom dependencies
+  ansible.builtin.apt:
+    # NB get the command dependencies with:
+    #     hbom diagnostics --dry-run 2>&1 | perl -ne 'print "$1\n" if /\| hbom .*?\| execute\s+\| (\S+)/' | sort -u
+    #    see https://github.com/cdxgen/cdxgen/issues/4984
+    name:
+      - drm-info # for drm_info.
+      - edid-decode
+      - fwupd # for fwupdmgr.
+      - lshw
+      - pciutils # for lspci.
+      - usbutils # for lsusb.
+      - util-linux # for lsblk, lsmem, and lscpu.
+    install_recommends: false
+
+- name: Install hbom
+  args:
+    executable: /bin/bash
+  ansible.builtin.shell: "{{ lookup('file', 'install-hbom.sh') }}"
+  environment:
+    HBOM_VERSION: "{{ hbom_version }}"
+  register: hbom_result
+  changed_when: "'ANSIBLE CHANGED NO' not in hbom_result.stdout_lines"
