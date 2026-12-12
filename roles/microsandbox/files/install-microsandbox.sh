@@ -3,7 +3,7 @@ set -euxo pipefail
 
 # bail when already installed.
 if [ -x /opt/microsandbox/msb ]; then
-    # e.g. msb 0.8.4
+    # e.g. msb 0.8.5
     actual_version="$(/opt/microsandbox/msb --version 2>&1 | perl -ne '/^msb ([^ ]+)/ && print $1')"
     if [ "$actual_version" == "$MICROSANDBOX_VERSION" ]; then
         echo 'ANSIBLE CHANGED NO'
