@@ -13,4 +13,4 @@ collections:
     version: 5.4.1
   # see https://galaxy.ansible.com/kubernetes/core
   - name: kubernetes.core
-    version: 6.6.0
+    version: 7.0.0
