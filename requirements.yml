@@ -10,7 +10,7 @@ collections:
     version: 14.1.0
   # see https://galaxy.ansible.com/community/docker
   - name: community.docker
-    version: 5.4.1
+    version: 5.4.2
   # see https://galaxy.ansible.com/kubernetes/core
   - name: kubernetes.core
     version: 7.0.0
