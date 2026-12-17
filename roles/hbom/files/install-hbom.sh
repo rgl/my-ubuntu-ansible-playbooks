@@ -3,7 +3,7 @@ set -euxo pipefail
 
 # bail when already installed.
 if [ -x /usr/local/bin/hbom ]; then
-    # e.g. CycloneDX Generator 13.9.0
+    # e.g. CycloneDX Generator 13.10.1
     actual_version="$(/usr/local/bin/hbom --version | perl -ne '/^CycloneDX Generator (.+)$/ && print $1')"
     if [ "$actual_version" == "$HBOM_VERSION" ]; then
         echo 'ANSIBLE CHANGED NO'
