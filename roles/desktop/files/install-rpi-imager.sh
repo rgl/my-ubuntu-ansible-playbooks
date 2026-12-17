@@ -11,7 +11,7 @@ if [ -r /usr/local/share/applications/rpi-imager.desktop ]; then
 fi
 
 # download and install.
-url="https://github.com/raspberrypi/rpi-imager/releases/download/v${RPI_IMAGER_VERSION}/Raspberry_Pi_Imager-v${RPI_IMAGER_VERSION}-desktop-x86_64.AppImage"
+url="https://github.com/raspberrypi/rpi-imager/releases/download/v${RPI_IMAGER_VERSION}/imager_${RPI_IMAGER_VERSION}_amd64.AppImage"
 t="$(mktemp -q -d --suffix=.rpi-imager)"
 pushd "$t"
 wget -qO rpi-imager "$url"
@@ -26,7 +26,7 @@ Version=1.5
 Name=Raspberry Pi Imager
 Comment=Tool for writing images to SD cards for Raspberry Pi
 Icon=rpi-imager
-Exec=pkexec --disable-internal-agent /usr/local/bin/rpi-imager --disable-telemetry %u
+Exec=/usr/local/bin/rpi-imager --disable-telemetry %u
 Categories=Utility;
 StartupNotify=false
 MimeType=x-scheme-handler/rpi-imager;application/vnd.raspberrypi.imager-manifest+json;
